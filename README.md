@@ -27,7 +27,7 @@ The formula used by the large majority of state teacher retirement systems is:
 
 - **CalSTRS (California)**: ~2.0% at age 60 (age-graded 1.1%-2.4% below 60)
 - **Texas TRS**: ~2.3%
-- **Florida FRS**: ~2.3% at age 62
+- **Florida FRS**: ~1.6% Regular Class
 
 ## Learn more
 
